@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "gameId": "us-mega-millions",
   "draw": {
-    "id": "us-mega-millions-2026-12-01",
+    "id": "us-mega-millions-2026-12-04",
     "gameId": "us-mega-millions",
-    "localDate": "2026-12-01",
-    "drawnAt": "2026-12-02T04:00:00Z",
+    "localDate": "2026-12-04",
+    "drawnAt": "2026-12-05T04:00:00Z",
     "main": [
-      11,
-      26,
-      29,
-      31,
-      52
+      10,
+      17,
+      23,
+      33,
+      49
     ],
     "bonus": [
       {
         "name": "Mega Ball",
         "numbers": [
-          10
+          13
         ]
       }
     ],
@@ -27,5 +27,5 @@
   "next": {
     "drawnAt": "2026-12-09T04:00:00Z"
   },
-  "updatedAt": "2026-12-05T08:09:40Z"
+  "updatedAt": "2026-12-05T17:09:05Z"
 }
