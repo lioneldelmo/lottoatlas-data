@@ -4,6 +4,34 @@
   "year": 2026,
   "draws": [
     {
+      "id": "us-powerball-2026-12-05",
+      "gameId": "us-powerball",
+      "localDate": "2026-12-05",
+      "drawnAt": "2026-12-06T03:59:00Z",
+      "main": [
+        3,
+        8,
+        36,
+        38,
+        44
+      ],
+      "bonus": [
+        {
+          "name": "Powerball",
+          "numbers": [
+            7
+          ]
+        }
+      ],
+      "extras": [
+        {
+          "name": "Multiplier",
+          "value": "2x"
+        }
+      ],
+      "source": "https://data.ny.gov/d/d6yy-54nr"
+    },
+    {
       "id": "us-powerball-2026-12-02",
       "gameId": "us-powerball",
       "localDate": "2026-12-02",
