@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T04:02:48Z",
+  "generatedAt": "2026-12-12T08:36:17Z",
   "games": {
     "us-powerball": {
       "latestDrawId": "us-powerball-2026-12-09",
@@ -11,9 +11,9 @@
       ]
     },
     "us-mega-millions": {
-      "latestDrawId": "us-mega-millions-2026-12-08",
-      "latestLocalDate": "2026-12-08",
-      "updatedAt": "2026-12-12T04:02:48Z",
+      "latestDrawId": "us-mega-millions-2026-12-11",
+      "latestLocalDate": "2026-12-11",
+      "updatedAt": "2026-12-12T08:36:17Z",
       "historyYears": [
         2026
       ]
