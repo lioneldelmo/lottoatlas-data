@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T04:02:57Z",
+  "generatedAt": "2026-12-24T08:46:38Z",
   "games": {
     "us-powerball": {
-      "latestDrawId": "us-powerball-2026-12-21",
-      "latestLocalDate": "2026-12-21",
-      "updatedAt": "2026-12-24T04:02:57Z",
+      "latestDrawId": "us-powerball-2026-12-23",
+      "latestLocalDate": "2026-12-23",
+      "updatedAt": "2026-12-24T08:46:38Z",
       "historyYears": [
         2026
       ]
