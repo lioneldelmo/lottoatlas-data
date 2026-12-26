@@ -4,6 +4,29 @@
   "year": 2026,
   "draws": [
     {
+      "id": "us-mega-millions-2026-12-25",
+      "gameId": "us-mega-millions",
+      "localDate": "2026-12-25",
+      "drawnAt": "2026-12-26T04:00:00Z",
+      "main": [
+        3,
+        18,
+        30,
+        42,
+        65
+      ],
+      "bonus": [
+        {
+          "name": "Mega Ball",
+          "numbers": [
+            6
+          ]
+        }
+      ],
+      "extras": [],
+      "source": "https://data.ny.gov/d/5xaw-6ayf"
+    },
+    {
       "id": "us-mega-millions-2026-12-22",
       "gameId": "us-mega-millions",
       "localDate": "2026-12-22",
