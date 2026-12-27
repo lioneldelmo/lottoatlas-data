@@ -2,22 +2,22 @@
   "schemaVersion": 1,
   "gameId": "us-powerball",
   "draw": {
-    "id": "us-powerball-2026-12-23",
+    "id": "us-powerball-2026-12-26",
     "gameId": "us-powerball",
-    "localDate": "2026-12-23",
-    "drawnAt": "2026-12-24T03:59:00Z",
+    "localDate": "2026-12-26",
+    "drawnAt": "2026-12-27T03:59:00Z",
     "main": [
-      31,
-      41,
-      46,
-      55,
-      64
+      27,
+      40,
+      52,
+      65,
+      66
     ],
     "bonus": [
       {
         "name": "Powerball",
         "numbers": [
-          19
+          3
         ]
       }
     ],
@@ -32,5 +32,5 @@
   "next": {
     "drawnAt": "2026-12-29T03:59:00Z"
   },
-  "updatedAt": "2026-12-27T04:02:27Z"
+  "updatedAt": "2026-12-27T08:46:16Z"
 }
